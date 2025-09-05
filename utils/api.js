@@ -1,4 +1,4 @@
-const endpoint = "https://52ve8mm1q0ra.share.zrok.io";
+const endpoint = "https://ixk9cqrvwl5t.share.zrok.io";
 const headers = {
     "skip_zrok_interstitial": "true"
 };
